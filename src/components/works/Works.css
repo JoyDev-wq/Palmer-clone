@@ -1,0 +1,403 @@
+.work {
+  padding-top: 10rem;
+  width: 100%;
+  /* height: 300vh; */
+}
+.work-body {
+  overflow: hidden;
+}
+.work-heading {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.388);
+}
+.work-title {
+  overflow: hidden;
+  display: inline-block;
+  white-space: nowrap;
+  animation: scroll 18s linear infinite;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.388);
+}
+.work-title p {
+  margin: 3rem 0;
+  font-weight: bold;
+  display: inline-block;
+  font-size: 12rem;
+}
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-20%);
+  }
+}
+.work-para {
+  width: 32vw;
+}
+.work-para p {
+  color: rgb(174, 173, 173);
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+.work-para p span {
+  color: white;
+}
+.work-para button {
+  margin-top: 2rem;
+  padding: 0.5rem 1.2rem;
+  color: white;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border: 2px solid white;
+  border-radius: 50px;
+}
+.work-para button:hover {
+  color: black;
+  background-color: white;
+  transition: all ease-in-out 0.6s;
+}
+
+.work-row-1 {
+  display: flex;
+  justify-content: space-between;
+}
+.work-row-1 .work-1 {
+  margin-top: 5rem;
+  width: 35vw;
+  height: 35vw;
+  position: relative;
+}
+
+.work-row-1 .work-1 .picture {
+  width: 35vw;
+  height: 35vw;
+  background-image: url("../../assets/work/work-1-2.avif");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.work-1 .picture p {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  position: absolute;
+  color: black;
+  background-color: rgb(255, 255, 255);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease;
+}
+.work-1 .picture:hover p {
+  opacity: 1;
+  visibility: visible;
+}
+.work-1 .picture .dark-bg-hover {
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+}
+.work-1 .picture:hover .dark-bg-hover {
+  opacity: 1;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(7, 7, 7, 0.51);
+  position: absolute;
+  z-index: 7;
+}
+.work-1 .picture img {
+  border-radius: 10px;
+  width: 15vw;
+  transition: transform 0.3s ease;
+  z-index: 8;
+}
+.picture:hover img {
+  transform: scale(1.1);
+}
+.work-1 .caption {
+  display: flex;
+  justify-content: space-between;
+}
+
+.work-row-1 .work-2 {
+  width: 30vw;
+  height: 20vw;
+}
+.work-row-1 .work-2 .picture {
+  width: 30vw;
+  height: 20vw;
+  background-image: url("../../assets//work/work-2-2.avif");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+.work-2 .picture p {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  position: absolute;
+  color: black;
+  background-color: rgb(255, 255, 255);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease;
+}
+.work-2 .picture:hover p {
+  opacity: 1;
+  visibility: visible;
+}
+
+/*  */
+.work-2 .picture .dark-bg-hover {
+  opacity: 0;
+  z-index: 8;
+  transition: opacity 0.2s ease-out;
+}
+.work-2 .picture:hover .dark-bg-hover {
+  opacity: 1;
+  width: 30vw;
+  height: 20vw;
+  background-color: rgba(0, 0, 0, 0.51);
+  position: absolute;
+  z-index: 1;
+}
+/*  */
+.work-2 .picture img {
+  border-radius: 10px;
+  width: 15vw;
+  overflow: hidden;
+  z-index: 9;
+  transition: transform 0.6s ease;
+}
+
+.picture:hover img {
+  transform: scale(1.1);
+}
+.work-2 .caption {
+  display: flex;
+  justify-content: space-between;
+}
+/* ////////////////////////// */
+.work-row-2 {
+  margin: 10rem auto;
+}
+.work-row-2 .work-3 .picture {
+  margin: 0 auto;
+  width: 25vw;
+  height: 30vw;
+  background-image: url("../../assets/work/work-3-1.avif");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  position: relative;
+}
+.picture p {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  position: absolute;
+  color: black;
+  background-color: rgb(255, 255, 255);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease;
+}
+.picture:hover p {
+  opacity: 1;
+  visibility: visible;
+}
+.work-3 .picture .dark-bg-hover {
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+}
+.work-3 .picture:hover .dark-bg-hover {
+  opacity: 1;
+  width: 25vw;
+  height: 30vw;
+  background-color: rgba(0, 0, 0, 0.51);
+  position: absolute;
+  z-index: 8;
+}
+.work-3 .picture img {
+  border-radius: 10px;
+  width: 12vw;
+  height: 25vh;
+  object-fit: cover;
+  object-position: center;
+  transition: all 1s ease;
+}
+.work-3 .picture:hover img {
+  transform: scale(1.1);
+}
+.work-3 .caption {
+  width: 25vw;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* //// */
+.work-row-3 {
+  margin-top: 16rem;
+  display: flex;
+  justify-content: space-between;
+}
+.work-row-3 .work-4 {
+  margin-top: 4rem;
+  width: 30vw;
+  height: 20vw;
+  position: relative;
+}
+
+.work-row-3 .work-4 .picture {
+  width: 100%;
+  height: 100%;
+  background-image: url("../../assets/work/work-4-2.avif");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.work-4 .picture p {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  position: absolute;
+  color: black;
+  background-color: rgb(255, 255, 255);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease;
+}
+.work-4 .picture:hover p {
+  opacity: 1;
+  visibility: visible;
+}
+
+/*  */
+.work-4 .picture .dark-bg-hover {
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+}
+.work-4 .picture:hover .dark-bg-hover {
+  opacity: 1;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.51);
+  position: absolute;
+  z-index: 1;
+}
+/* .work-4 .picture img {
+  border-radius: 10px;
+  width: 15vw;
+} */
+.work-4 .picture img {
+  border-radius: 10px;
+  width: 13vw;
+  transition: transform 0.3s ease;
+  z-index: 9;
+}
+.picture:hover img {
+  transform: scale(1.1);
+}
+.work-4 .caption {
+  display: flex;
+  justify-content: space-between;
+}
+/*  */
+
+.work-row-3 .work-5 .picture {
+  width: 25vw;
+  height: 25vw;
+  background-image: url("../../assets/work/page-5-2.avif");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  position: relative;
+}
+
+.work-5 .caption {
+  display: flex;
+  justify-content: space-between;
+}
+.work-5 .picture p {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  position: absolute;
+  color: black;
+  background-color: rgb(255, 255, 255);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease;
+}
+.work-5 .picture:hover p {
+  opacity: 1;
+  visibility: visible;
+}
+.work-5 .picture .dark-bg-hover {
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+}
+.work-5 .picture:hover .dark-bg-hover {
+  opacity: 1;
+  width: 25vw;
+  height: 25vw;
+  background-color: rgba(0, 0, 0, 0.51);
+  position: absolute;
+  z-index: 1;
+}
+.work-5 .picture img {
+  border-radius: 10px;
+  width: 13vw;
+  transition: transform 0.3s ease;
+  z-index: 9;
+}
+.picture:hover img {
+  transform: scale(1.1);
+}

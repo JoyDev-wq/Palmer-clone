@@ -1,0 +1,90 @@
+.contact {
+  width: 100%;
+  height: 100vh;
+  margin-top: 5rem;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  color: grey;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.27);
+}
+.heading > p {
+  color: white;
+}
+.contact-body {
+  padding: 2rem 1rem;
+  display: flex;
+  position: relative;
+}
+.contact-right {
+  z-index: 9;
+}
+.contact-right img {
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center;
+  width: 25vw;
+  height: 85vh;
+}
+.contact-left {
+  background: transparent;
+  margin-left: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 9;
+}
+.contact-title p {
+  letter-spacing: -1px;
+  font-size: 3.1rem;
+}
+.contact-title button {
+  padding: 0.5rem 1.2rem;
+  color: white;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border: 2px solid white;
+  border-radius: 50px;
+}
+.contact-title button:hover {
+  color: black;
+  background-color: white;
+  transition: all ease-in-out 0.6s;
+}
+.contact-brands .brands {
+  margin: 0 0.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+.contact-brands .brand-2 {
+  margin: 0 6rem;
+  display: flex;
+  justify-content: space-around;
+}
+.contact-brands img {
+  border-radius: 10px;
+  padding: 63px 60px;
+  border: 1px solid rgba(128, 128, 128, 0.418);
+  width: 60px;
+}
+.contact .contact-label {
+  top: 30rem;
+  width: 100%;
+  position: absolute;
+  background-color: white;
+  z-index: 1;
+}
+.contact-label ul {
+  padding: 0 1rem;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  list-style: none;
+}
+.contact-label ul li {
+  background-color: #fff;
+  color: black;
+}

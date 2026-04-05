@@ -1,0 +1,31 @@
+.testimonial {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  overflow: hidden;
+}
+.testimonial .loop {
+  display: flex;
+  align-items: center;
+}
+.loop .content {
+  white-space: nowrap;
+    font-size: 6rem;
+}
+
+.movex {
+  animation-name: moveAnimation;
+  animation-duration: 14s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes moveAnimation {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

@@ -1,0 +1,61 @@
+.experiance {
+  width: 100%;
+  height: 100vh;
+  margin-top: 10rem;
+}
+.experiance-heading {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.357);
+}
+.experiance-title {
+  margin-top: 5rem;
+  display: flex;
+  justify-content: space-between;
+}
+.experiance-title p {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  font-size: 10rem;
+}
+.experiance-title img {
+  width: 10rem;
+  height: 15rem;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 15px;
+}
+.experiance-label ul {
+  display: flex;
+  list-style: none;
+  justify-content: space-around;
+  color: black;
+  background-color: #ffffff;
+}
+.experiance-label ul li {
+  background-color: #fff;
+}
+.experiance-bottom {
+  margin-top: 5rem;
+}
+.experiance-bottom .row-1:first-child {
+  border-top: 1px solid rgba(128, 128, 128, 0.331);
+}
+.experiance-bottom .row-1 {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 10rem;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.331);
+}
+
+.row-1 .text-1,
+.text-2 {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+}
+.row-1 .text-1 p {
+  width: 8rem;
+}

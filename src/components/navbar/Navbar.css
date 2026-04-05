@@ -1,0 +1,48 @@
+.navbar {
+  top: 0;
+  width: 80%;
+  position: fixed;
+  z-index: 90;
+}
+.site-name {
+  font-family: Helvetica, sans-serif;
+}
+
+.navbar-container {
+  padding:0.4rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(110, 109, 109, 0.412);
+}
+.site-name {
+  font-size: 1.5rem;
+  font-weight: lighter;
+}
+.links p {
+  margin: 0;
+  font-size: 14px;
+}
+.links ul {
+  list-style: none;
+  color: grey;
+  display: flex;
+  font-size: 12px;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.links ul li {
+  margin-right: 4px;
+}
+
+.location .city {
+  margin: 0;
+  font-size: 14px;
+}
+.location .s {
+  margin: 0;
+  color: grey;
+  font-size: 12px;
+}

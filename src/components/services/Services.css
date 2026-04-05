@@ -1,0 +1,73 @@
+.services {
+  width: 100%;
+  margin-top: 10rem;
+}
+.services .cursor{
+  transition: all ease 0.5s;
+}
+.service-heading {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+}
+.service-title .title {
+  font-size: 13rem;
+  margin: 2rem 0;
+  letter-spacing: -8px;
+  font-weight: bold;
+  position: relative;
+}
+.service-title .title span {
+  height: 100%;
+  font-size: 3rem;
+  top: 0;
+  background: transparent;
+  position: absolute;
+}
+.service-title .title-label {
+  display: flex;
+  background-color: white;
+  color: black;
+  justify-content: space-around;
+}
+.title-label p {
+  margin: 0;
+  background-color: white;
+  color: black;
+}
+.service-details{
+    margin-top: 5rem;
+
+}
+.four-service{
+    padding: 2rem 0;
+    margin-left: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+    width: 60vw;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.371);
+    cursor: pointer;
+}
+.four-service:nth-child(1){
+    border-top:1px solid rgba(128, 128, 128, 0.371);
+}
+.four-service .service-name{
+    display: flex;
+    gap: 10rem;
+    align-items: center;
+    justify-content: space-between;
+}
+.four-service .s-no{
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+.four-service .title{
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+.four-service .para{
+    width: 30vw;
+    color: grey;
+}
